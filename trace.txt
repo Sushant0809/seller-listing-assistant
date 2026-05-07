@@ -1,0 +1,1032 @@
+ "brand": "FitGear",
+            "color": "Navy Blue",
+            "size": "M",
+            "material": "Polyester-Spandex"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "passed": false,
+        "missing_fields": [
+          "images (min 2 required, got 1)"
+        ]
+      }
+    },
+    {
+      "name": "update_listing",
+      "args": {
+        "listing_id": "LST-1C8A5",
+        "field_path": "images",
+        "new_value": "[\"image_front.jpg\", \"back_image.jpg\"]"
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "field_path": "images",
+        "old_value": [
+          "front.jpg"
+        ],
+        "new_value": [
+          "image_front.jpg",
+          "back_image.jpg"
+        ],
+        "updated": true
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-1C8A5"
+        }
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "name": "publish_listing",
+      "args": {
+        "listing_id": "LST-1C8A5"
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "status": "published",
+        "message": "Your listing is now live on the marketplace."
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-AD679",
+          "title": "Men's Running Tshirt Compression",
+          "description": "Moisture wicking compression fit tshirt for gym and running.",
+          "category": "Clothing > Men > Casual",
+          "price": 599,
+          "currency": "INR",
+          "images": [
+            "front.jpg"
+          ],
+          "attributes": {
+            "brand": "FitGear",
+            "color": "Navy Blue",
+            "size": "M",
+            "material": "Polyester-Spandex"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-AD679",
+        "passed": false,
+        "missing_fields": [
+          "images (min 2 required, got 1)"
+        ]
+      }
+    }
+  ],
+  "assistant": "Still getting fragments! \ud83d\ude04 I hear you, but `material` isn't the issue here.\n\n**Here's the simple truth:**\n\n> \u2705 Everything else looks great!\n> \u274c **Just one more image filename needed!**\n\nPlease send me **one single complete message** like:\n\n```\nMy second image is side.jpg\n```\n\nThat's it! One filename and your listing is **published instantly**! \ud83d\ude80\ud83d\udcf8",
+  "listing_state": {
+    "listing_id": "LST-AD679",
+    "triage_state": "CORRECTION_LOOP",
+    "remaining_issues": [
+      "images (min 2 required, got 1)"
+    ],
+    "resolved_issues": [
+      "images"
+    ],
+    "last_validation_passed": false,
+    "correction_turns": 1,
+    "escalation_triggered": false
+  }
+}
+
+{
+  "timestamp": "2026-05-07T12:29:20.103321+00:00",
+  "session_id": "SES-EE5503",
+  "turn": 22,
+  "user": "},",
+  "tool_calls": [
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "title": "Premium Bluetooth Headphones - Noise Cancelling",
+          "description": "Experience crystal clear audio with our premium headphones. Features active noise cancellation, 30-hour battery life, and comfortable over-ear design.",
+          "category": "Electronics > Audio > Headphones",
+          "price": 2499,
+          "images": [
+            "img_front.jpg",
+            "img_side.jpg",
+            "img_box.jpg"
+          ],
+          "attributes": {
+            "brand": "SoundMax",
+            "color": "Matte Black",
+            "connectivity": "Bluetooth 5.3",
+            "warranty_months": 12
+          },
+          "declared_origin": "Imported",
+          "listing_id": "LST-714D6"
+        }
+      },
+      "result": {
+        "listing_id": "LST-714D6",
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "name": "publish_listing",
+      "args": {
+        "listing_id": "LST-714D6"
+      },
+      "result": {
+        "listing_id": "LST-714D6",
+        "status": "published",
+        "message": "Your listing is now live on the marketplace."
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-46092",
+          "title": "USB Cable",
+          "description": "",
+          "category": "Electronics > Accessories > Cables",
+          "currency": "INR",
+          "images": [],
+          "attributes": {},
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-46092",
+        "passed": false,
+        "missing_fields": [
+          "description",
+          "price",
+          "images",
+          "attributes.brand",
+          "images (min 2 required, got 0)",
+          "description too short (min 30 chars, got 0)"
+        ]
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-2C8FC",
+          "title": "USB Cable",
+          "description": "It is brand new phone in black in color",
+          "category": "Electronics > Accessories > Cables",
+          "currency": "INR",
+          "price": 1000,
+          "images": [
+            "image1.jpg",
+            "image2.jpg"
+          ],
+          "attributes": {
+            "brand": "Motorola"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-2C8FC",
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "name": "publish_listing",
+      "args": {
+        "listing_id": "LST-2C8FC"
+      },
+      "result": {
+        "listing_id": "LST-2C8FC",
+        "status": "published",
+        "message": "Your listing is now live on the marketplace."
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-1C8A5",
+          "title": "Men's Running Tshirt Compression",
+          "description": "Moisture wicking compression fit tshirt for gym and running.",
+          "category": "Clothing > Men > Casual",
+          "price": 599,
+          "currency": "INR",
+          "images": [
+            "front.jpg"
+          ],
+          "attributes": {
+            "brand": "FitGear",
+            "color": "Navy Blue",
+            "size": "M",
+            "material": "Polyester-Spandex"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "passed": false,
+        "missing_fields": [
+          "images (min 2 required, got 1)"
+        ]
+      }
+    },
+    {
+      "name": "update_listing",
+      "args": {
+        "listing_id": "LST-1C8A5",
+        "field_path": "images",
+        "new_value": "[\"image_front.jpg\", \"back_image.jpg\"]"
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "field_path": "images",
+        "old_value": [
+          "front.jpg"
+        ],
+        "new_value": [
+          "image_front.jpg",
+          "back_image.jpg"
+        ],
+        "updated": true
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-1C8A5"
+        }
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "name": "publish_listing",
+      "args": {
+        "listing_id": "LST-1C8A5"
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "status": "published",
+        "message": "Your listing is now live on the marketplace."
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-AD679",
+          "title": "Men's Running Tshirt Compression",
+          "description": "Moisture wicking compression fit tshirt for gym and running.",
+          "category": "Clothing > Men > Casual",
+          "price": 599,
+          "currency": "INR",
+          "images": [
+            "front.jpg"
+          ],
+          "attributes": {
+            "brand": "FitGear",
+            "color": "Navy Blue",
+            "size": "M",
+            "material": "Polyester-Spandex"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-AD679",
+        "passed": false,
+        "missing_fields": [
+          "images (min 2 required, got 1)"
+        ]
+      }
+    }
+  ],
+  "assistant": "Looks like that was just a closing bracket! \ud83d\ude04\n\nI think you may be copying and pasting a JSON block piece by piece. Could you please **send the whole thing at once**? \n\nBut honestly, all I need is super simple \u2014 just tell me your second image filename in plain English:\n\n> *\"My second image is **[filename].jpg**\"*\n\nThat's the **only thing** needed to publish your listing right now! \ud83d\ude80\ud83d\udcf8",
+  "listing_state": {
+    "listing_id": "LST-AD679",
+    "triage_state": "CORRECTION_LOOP",
+    "remaining_issues": [
+      "images (min 2 required, got 1)"
+    ],
+    "resolved_issues": [
+      "images"
+    ],
+    "last_validation_passed": false,
+    "correction_turns": 1,
+    "escalation_triggered": false
+  }
+}
+
+{
+  "timestamp": "2026-05-07T12:29:24.945832+00:00",
+  "session_id": "SES-EE5503",
+  "turn": 23,
+  "user": "\"declared_origin\": \"Domestic\"",
+  "tool_calls": [
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "title": "Premium Bluetooth Headphones - Noise Cancelling",
+          "description": "Experience crystal clear audio with our premium headphones. Features active noise cancellation, 30-hour battery life, and comfortable over-ear design.",
+          "category": "Electronics > Audio > Headphones",
+          "price": 2499,
+          "images": [
+            "img_front.jpg",
+            "img_side.jpg",
+            "img_box.jpg"
+          ],
+          "attributes": {
+            "brand": "SoundMax",
+            "color": "Matte Black",
+            "connectivity": "Bluetooth 5.3",
+            "warranty_months": 12
+          },
+          "declared_origin": "Imported",
+          "listing_id": "LST-714D6"
+        }
+      },
+      "result": {
+        "listing_id": "LST-714D6",
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "name": "publish_listing",
+      "args": {
+        "listing_id": "LST-714D6"
+      },
+      "result": {
+        "listing_id": "LST-714D6",
+        "status": "published",
+        "message": "Your listing is now live on the marketplace."
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-46092",
+          "title": "USB Cable",
+          "description": "",
+          "category": "Electronics > Accessories > Cables",
+          "currency": "INR",
+          "images": [],
+          "attributes": {},
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-46092",
+        "passed": false,
+        "missing_fields": [
+          "description",
+          "price",
+          "images",
+          "attributes.brand",
+          "images (min 2 required, got 0)",
+          "description too short (min 30 chars, got 0)"
+        ]
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-2C8FC",
+          "title": "USB Cable",
+          "description": "It is brand new phone in black in color",
+          "category": "Electronics > Accessories > Cables",
+          "currency": "INR",
+          "price": 1000,
+          "images": [
+            "image1.jpg",
+            "image2.jpg"
+          ],
+          "attributes": {
+            "brand": "Motorola"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-2C8FC",
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "name": "publish_listing",
+      "args": {
+        "listing_id": "LST-2C8FC"
+      },
+      "result": {
+        "listing_id": "LST-2C8FC",
+        "status": "published",
+        "message": "Your listing is now live on the marketplace."
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-1C8A5",
+          "title": "Men's Running Tshirt Compression",
+          "description": "Moisture wicking compression fit tshirt for gym and running.",
+          "category": "Clothing > Men > Casual",
+          "price": 599,
+          "currency": "INR",
+          "images": [
+            "front.jpg"
+          ],
+          "attributes": {
+            "brand": "FitGear",
+            "color": "Navy Blue",
+            "size": "M",
+            "material": "Polyester-Spandex"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "passed": false,
+        "missing_fields": [
+          "images (min 2 required, got 1)"
+        ]
+      }
+    },
+    {
+      "name": "update_listing",
+      "args": {
+        "listing_id": "LST-1C8A5",
+        "field_path": "images",
+        "new_value": "[\"image_front.jpg\", \"back_image.jpg\"]"
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "field_path": "images",
+        "old_value": [
+          "front.jpg"
+        ],
+        "new_value": [
+          "image_front.jpg",
+          "back_image.jpg"
+        ],
+        "updated": true
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-1C8A5"
+        }
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "name": "publish_listing",
+      "args": {
+        "listing_id": "LST-1C8A5"
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "status": "published",
+        "message": "Your listing is now live on the marketplace."
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-AD679",
+          "title": "Men's Running Tshirt Compression",
+          "description": "Moisture wicking compression fit tshirt for gym and running.",
+          "category": "Clothing > Men > Casual",
+          "price": 599,
+          "currency": "INR",
+          "images": [
+            "front.jpg"
+          ],
+          "attributes": {
+            "brand": "FitGear",
+            "color": "Navy Blue",
+            "size": "M",
+            "material": "Polyester-Spandex"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-AD679",
+        "passed": false,
+        "missing_fields": [
+          "images (min 2 required, got 1)"
+        ]
+      }
+    }
+  ],
+  "assistant": "Still not quite what I need! \ud83d\ude0a `declared_origin` is already handled \u2014 not the issue here.\n\nI want to be very straightforward with you:\n\n---\n\n### \ud83d\udea8 One Thing Left:\n**You need at least 2 images. You currently have 1.**\n\n---\n\nJust send me **any second image filename**, for example:\n\n| What you type | What I'll do |\n|---------------|--------------|\n| `\"My second image is back.jpg\"` | Update images & publish instantly! |\n| `[\"front.jpg\", \"side.jpg\"]` | Update images & publish instantly! |\n\n**What is your second image filename?** \ud83d\udcf8",
+  "listing_state": {
+    "listing_id": "LST-AD679",
+    "triage_state": "CORRECTION_LOOP",
+    "remaining_issues": [
+      "images (min 2 required, got 1)"
+    ],
+    "resolved_issues": [
+      "images"
+    ],
+    "last_validation_passed": false,
+    "correction_turns": 1,
+    "escalation_triggered": false
+  }
+}
+
+{
+  "timestamp": "2026-05-07T12:29:28.175026+00:00",
+  "session_id": "SES-EE5503",
+  "turn": 24,
+  "user": "}",
+  "tool_calls": [
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "title": "Premium Bluetooth Headphones - Noise Cancelling",
+          "description": "Experience crystal clear audio with our premium headphones. Features active noise cancellation, 30-hour battery life, and comfortable over-ear design.",
+          "category": "Electronics > Audio > Headphones",
+          "price": 2499,
+          "images": [
+            "img_front.jpg",
+            "img_side.jpg",
+            "img_box.jpg"
+          ],
+          "attributes": {
+            "brand": "SoundMax",
+            "color": "Matte Black",
+            "connectivity": "Bluetooth 5.3",
+            "warranty_months": 12
+          },
+          "declared_origin": "Imported",
+          "listing_id": "LST-714D6"
+        }
+      },
+      "result": {
+        "listing_id": "LST-714D6",
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "name": "publish_listing",
+      "args": {
+        "listing_id": "LST-714D6"
+      },
+      "result": {
+        "listing_id": "LST-714D6",
+        "status": "published",
+        "message": "Your listing is now live on the marketplace."
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-46092",
+          "title": "USB Cable",
+          "description": "",
+          "category": "Electronics > Accessories > Cables",
+          "currency": "INR",
+          "images": [],
+          "attributes": {},
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-46092",
+        "passed": false,
+        "missing_fields": [
+          "description",
+          "price",
+          "images",
+          "attributes.brand",
+          "images (min 2 required, got 0)",
+          "description too short (min 30 chars, got 0)"
+        ]
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-2C8FC",
+          "title": "USB Cable",
+          "description": "It is brand new phone in black in color",
+          "category": "Electronics > Accessories > Cables",
+          "currency": "INR",
+          "price": 1000,
+          "images": [
+            "image1.jpg",
+            "image2.jpg"
+          ],
+          "attributes": {
+            "brand": "Motorola"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-2C8FC",
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "name": "publish_listing",
+      "args": {
+        "listing_id": "LST-2C8FC"
+      },
+      "result": {
+        "listing_id": "LST-2C8FC",
+        "status": "published",
+        "message": "Your listing is now live on the marketplace."
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-1C8A5",
+          "title": "Men's Running Tshirt Compression",
+          "description": "Moisture wicking compression fit tshirt for gym and running.",
+          "category": "Clothing > Men > Casual",
+          "price": 599,
+          "currency": "INR",
+          "images": [
+            "front.jpg"
+          ],
+          "attributes": {
+            "brand": "FitGear",
+            "color": "Navy Blue",
+            "size": "M",
+            "material": "Polyester-Spandex"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "passed": false,
+        "missing_fields": [
+          "images (min 2 required, got 1)"
+        ]
+      }
+    },
+    {
+      "name": "update_listing",
+      "args": {
+        "listing_id": "LST-1C8A5",
+        "field_path": "images",
+        "new_value": "[\"image_front.jpg\", \"back_image.jpg\"]"
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "field_path": "images",
+        "old_value": [
+          "front.jpg"
+        ],
+        "new_value": [
+          "image_front.jpg",
+          "back_image.jpg"
+        ],
+        "updated": true
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-1C8A5"
+        }
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "name": "publish_listing",
+      "args": {
+        "listing_id": "LST-1C8A5"
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "status": "published",
+        "message": "Your listing is now live on the marketplace."
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-AD679",
+          "title": "Men's Running Tshirt Compression",
+          "description": "Moisture wicking compression fit tshirt for gym and running.",
+          "category": "Clothing > Men > Casual",
+          "price": 599,
+          "currency": "INR",
+          "images": [
+            "front.jpg"
+          ],
+          "attributes": {
+            "brand": "FitGear",
+            "color": "Navy Blue",
+            "size": "M",
+            "material": "Polyester-Spandex"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-AD679",
+        "passed": false,
+        "missing_fields": [
+          "images (min 2 required, got 1)"
+        ]
+      }
+    }
+  ],
+  "assistant": "Just another closing bracket! \ud83d\ude04\n\nI think you might be pasting a JSON object line by line. That's totally fine \u2014 but I only need **one specific piece** from it:\n\n### \ud83d\udc47 Just tell me this:\n\n**What are your image filenames?**\n\nFor example:\n```\nfront.jpg, back.jpg\n```\n\nThat's **all I need** to get your listing published right now! \ud83d\ude80",
+  "listing_state": {
+    "listing_id": "LST-AD679",
+    "triage_state": "CORRECTION_LOOP",
+    "remaining_issues": [
+      "images (min 2 required, got 1)"
+    ],
+    "resolved_issues": [
+      "images"
+    ],
+    "last_validation_passed": false,
+    "correction_turns": 1,
+    "escalation_triggered": false
+  }
+}
+
+{
+  "timestamp": "2026-05-07T12:29:31.089612+00:00",
+  "session_id": "SES-EE5503",
+  "turn": 25,
+  "user": "]\"listing_id\": \"LST-40022\",    \"title\": \"Men's Running Tshirt Compression\",    \"description\": \"Moisture wicking compression fit tshirt for gym and running.\",    \"category\": \"Clothing > Men > Casual\",    \"price\": 599,    \"currency\": \"INR\",    \"images\": [      \"front.jpg\"    ],    \"attributes\": {      \"brand\": \"FitGear\",      \"color\": \"Navy Blue\",      \"size\": \"M\",      \"material\": \"Polyester-Spandex\"    },    \"declared_origin\": \"Domestic\"  }]",
+  "tool_calls": [
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "title": "Premium Bluetooth Headphones - Noise Cancelling",
+          "description": "Experience crystal clear audio with our premium headphones. Features active noise cancellation, 30-hour battery life, and comfortable over-ear design.",
+          "category": "Electronics > Audio > Headphones",
+          "price": 2499,
+          "images": [
+            "img_front.jpg",
+            "img_side.jpg",
+            "img_box.jpg"
+          ],
+          "attributes": {
+            "brand": "SoundMax",
+            "color": "Matte Black",
+            "connectivity": "Bluetooth 5.3",
+            "warranty_months": 12
+          },
+          "declared_origin": "Imported",
+          "listing_id": "LST-714D6"
+        }
+      },
+      "result": {
+        "listing_id": "LST-714D6",
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "name": "publish_listing",
+      "args": {
+        "listing_id": "LST-714D6"
+      },
+      "result": {
+        "listing_id": "LST-714D6",
+        "status": "published",
+        "message": "Your listing is now live on the marketplace."
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-46092",
+          "title": "USB Cable",
+          "description": "",
+          "category": "Electronics > Accessories > Cables",
+          "currency": "INR",
+          "images": [],
+          "attributes": {},
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-46092",
+        "passed": false,
+        "missing_fields": [
+          "description",
+          "price",
+          "images",
+          "attributes.brand",
+          "images (min 2 required, got 0)",
+          "description too short (min 30 chars, got 0)"
+        ]
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-2C8FC",
+          "title": "USB Cable",
+          "description": "It is brand new phone in black in color",
+          "category": "Electronics > Accessories > Cables",
+          "currency": "INR",
+          "price": 1000,
+          "images": [
+            "image1.jpg",
+            "image2.jpg"
+          ],
+          "attributes": {
+            "brand": "Motorola"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-2C8FC",
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "name": "publish_listing",
+      "args": {
+        "listing_id": "LST-2C8FC"
+      },
+      "result": {
+        "listing_id": "LST-2C8FC",
+        "status": "published",
+        "message": "Your listing is now live on the marketplace."
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-1C8A5",
+          "title": "Men's Running Tshirt Compression",
+          "description": "Moisture wicking compression fit tshirt for gym and running.",
+          "category": "Clothing > Men > Casual",
+          "price": 599,
+          "currency": "INR",
+          "images": [
+            "front.jpg"
+          ],
+          "attributes": {
+            "brand": "FitGear",
+            "color": "Navy Blue",
+            "size": "M",
+            "material": "Polyester-Spandex"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "passed": false,
+        "missing_fields": [
+          "images (min 2 required, got 1)"
+        ]
+      }
+    },
+    {
+      "name": "update_listing",
+      "args": {
+        "listing_id": "LST-1C8A5",
+        "field_path": "images",
+        "new_value": "[\"image_front.jpg\", \"back_image.jpg\"]"
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "field_path": "images",
+        "old_value": [
+          "front.jpg"
+        ],
+        "new_value": [
+          "image_front.jpg",
+          "back_image.jpg"
+        ],
+        "updated": true
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-1C8A5"
+        }
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "passed": true,
+        "missing_fields": []
+      }
+    },
+    {
+      "name": "publish_listing",
+      "args": {
+        "listing_id": "LST-1C8A5"
+      },
+      "result": {
+        "listing_id": "LST-1C8A5",
+        "status": "published",
+        "message": "Your listing is now live on the marketplace."
+      }
+    },
+    {
+      "name": "validate_listing",
+      "args": {
+        "listing": {
+          "listing_id": "LST-AD679",
+          "title": "Men's Running Tshirt Compression",
+          "description": "Moisture wicking compression fit tshirt for gym and running.",
+          "category": "Clothing > Men > Casual",
+          "price": 599,
+          "currency": "INR",
+          "images": [
+            "front.jpg"
+          ],
+          "attributes": {
+            "brand": "FitGear",
+            "color": "Navy Blue",
+            "size": "M",
+            "material": "Polyester-Spandex"
+          },
+          "declared_origin": "Domestic"
+        }
+      },
+      "result": {
+        "listing_id": "LST-AD679",
+        "passed": false,
+        "missing_fields": [
+          "images (min 2 required, got 1)"
+        ]
+      }
+    }
+  ],
+  "assistant": "Now I have the full listing! I can see you have only **1 image** (`front.jpg`). I need at least one more image filename from you before I can publish.\n\n**What is your second image filename?** For example: `back.jpg`, `side.jpg`, etc.",
+  "listing_state": {
+    "listing_id": "LST-AD679",
+    "triage_state": "CORRECTION_LOOP",
+    "remaining_issues": [
+      "images (min 2 required, got 1)"
+    ],
+    "resolved_issues": [
+      "images"
+    ],
+    "last_validation_passed": false,
+    "correction_turns": 1,
+    "escalation_triggered": false
+  }
+}
+
+You: 
